@@ -2,10 +2,11 @@
 ```mermaid
 sequenceDiagram
     Client->>+Server: /v0/auth/login 요청
-    Server-->>-42API: 로그인 페이지 요청
-    42API-->>Client: 로그인 페이지 Redirection
+    Server-->>+42API: 42 로그인 페이지 요청
+    42API-->>-Server: 42 로그인 페이지 주소 응답
+    Server-->>-Client: 42 로그인 페이지 Redirection
     Client->>+42API: 42 로그인
-    42API-->>-Client: 지정한 URI Redirection
+    42API-->>-Client: 지정한 URI Redirection & 인가코드 응답
     Client->>+Server: 인가코드 전송
     Server->>+42API: 인가코드로 해당 사용자 Token 발급
     42API-->>-Server: 사용자 Token 발급
