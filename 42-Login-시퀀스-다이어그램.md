@@ -11,7 +11,7 @@ sequenceDiagram
     42API-->>Server: 8. 사용자 Token 발급
     Server->>42API: 9. Token으로 사용자 정보 조회
     42API-->>Server: 10. 사용자 정보 응답
-    Server-->Server: 11. 사용자 정보 조회
+    Server-->Server: 11. 사용자 정보 DB 조회
     alt DB에 저장된 사용자가 아닌 경우
         Server-->Client: 403 Forbidden 응답
     end
