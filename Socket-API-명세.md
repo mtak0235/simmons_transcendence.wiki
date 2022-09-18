@@ -171,10 +171,10 @@ data: {
 {
   channel: {
     channelName?: '드가자',
-    password?: 'vdasdf',
     accessLayer?: 'public' | 'private' | 'protected',
     score?: 12
-  }
+  },
+  password?: 'asdf'
 }
 ```
 
@@ -184,7 +184,6 @@ data: {
 socket.emit('broad:channel:updateChannel', data);
 data: {
   channelPublic: channelPublicDto,
-  passwordChanged: true | false // 이거 굳이 필요한가?
 };
 ```
 
