@@ -1,28 +1,3 @@
-<style type='text/css'>
-  [class*="red"] { color: red; }
-  [class*="green"] {color: green; }
-  [class*="yellow"] {color: yellow; }
-  
-</style>
-
-[Exception-1](#exception-1)
-
-<!-- <h3 class="red">Request</h3>
-
-```json
-
-Headers
-{
-}
-
-```
-
-<h3 class="red">Request</h3>
-
-```ts
-socket.emit('', data);
-``` -->
-
 # handleConnection
 
 - socket에 userDto 가지고 다님
